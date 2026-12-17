@@ -46,11 +46,8 @@ i'm also interested in game development, modding, hardware and reverse engineeri
 	<ProjectsSection class="border-l-emerald-500" />
 	<CertsSection />
 	<div class="grid grid-cols-1 gap-1 sm:grid-cols-3">
-		<!-- eslint-disable @typescript-eslint/no-confusing-void-expression -->
-		<!-- bug that hasnt been fixed yet https://github.com/sveltejs/svelte-eslint-parser/issues/657 -->
 		{@render link("pgp key", "/jack.asc")}
 		{@render link("email", "mailto:jack@jackssrt.com")}
 		{@render link("github", "https://github.com/jackssrt")}
-		<!-- eslint-enable @typescript-eslint/no-confusing-void-expression -->
 	</div>
 </div>
