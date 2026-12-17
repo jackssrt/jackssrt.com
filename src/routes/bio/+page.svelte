@@ -10,7 +10,7 @@
 	import ProjectsSection from "../ProjectsSection.svelte";
 
 	const DESCRIPTION =
-		"hai, im jackie~ :3\ni'm an 18 year old bisexual femboy :3c\ni like programming, linguistics, drawing and music! :D";
+		"hai, im jackie~ :3\ni'm an 18 year old bisexual femboy :3c\ni like programming, linguistics, drawing, and music! :D";
 </script>
 
 <svelte:head>
