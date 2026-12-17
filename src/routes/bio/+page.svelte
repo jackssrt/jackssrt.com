@@ -67,11 +67,11 @@
 	{#snippet icon()}
 		<LanguagesIcon />
 	{/snippet}
-	<p>i like languages a lot especially grammar c:<br />1000+ streak on duolingo</p>
+	<p>i like languages a lot especially grammar c:<br />ex 1000+ streak on duolingo</p>
 	<ul>
 		<li>swedish: native</li>
 		<li>english: C2</li>
-		<li>french: B2</li>
+		<li>french: C1 input, B2 output :c</li>
 	</ul>
 </BioSection>
 <BioSection class="border-l-violet-500" title="drawing">
