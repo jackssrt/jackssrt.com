@@ -6,8 +6,9 @@
 	import LanguagesIcon from "@iconify-svelte/lucide/languages";
 	import MusicIcon from "@iconify-svelte/lucide/music";
 	import avatar from "#lib/assets/bioavatar.png";
-	import BioSection from "./BioSection.svelte";
-	import ProjectsSection from "../ProjectsSection.svelte";
+	import BioSection from "#lib/components/sections/BioSection.svelte";
+	import ProjectsSection from "#lib/components/sections/projects/ProjectsSection.svelte";
+	import LanguageSection from "#lib/components/sections/LanguageSection.svelte";
 
 	const DESCRIPTION =
 		"hai, im jackie~ :3\ni'm an 18 year old bisexual femboy :3c\ni like programming, linguistics, drawing, and music! :D";
@@ -68,11 +69,7 @@
 		<LanguagesIcon />
 	{/snippet}
 	<p>i like languages a lot especially grammar c:<br />ex 1000+ streak on duolingo</p>
-	<ul>
-		<li>swedish: native</li>
-		<li>english: C2</li>
-		<li>french: C1 input, B2 output :c</li>
-	</ul>
+	<LanguageSection />
 </BioSection>
 <BioSection class="border-l-violet-500" title="drawing">
 	{#snippet icon()}

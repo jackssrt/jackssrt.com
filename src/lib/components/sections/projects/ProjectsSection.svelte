@@ -10,7 +10,7 @@
 
 <script lang="ts">
 	import Project from "./Project.svelte";
-	import ExpandableListSection from "./ExpandableListSection.svelte";
+	import ExpandableListSection from "./../ExpandableListSection.svelte";
 
 	const { class: klass }: { class: string } = $props();
 </script>

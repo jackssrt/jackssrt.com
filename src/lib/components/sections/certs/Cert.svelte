@@ -18,7 +18,6 @@
 	{href}
 	// eslint-disable-next-line @typescript-eslint/no-unsafe-call
 	class={match(type)
-		.with("language", () => "border-l-orange-500")
 		.with("programming", () => "border-l-sky-500")
 		.with("tech", () => "border-l-emerald-500")
 		.exhaustive()}

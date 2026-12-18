@@ -1,9 +1,10 @@
 <script lang="ts">
 	import Card from "#lib/components/Card.svelte";
 	import ExternalLink from "#lib/components/ExternalLink.svelte";
-	import ProjectsSection from "./ProjectsSection.svelte";
-	import CertsSection from "./CertsSection.svelte";
+	import ProjectsSection from "#lib/components/sections/projects/ProjectsSection.svelte";
+	import CertsSection from "#lib/components/sections/certs/CertsSection.svelte";
 	import avatar from "#lib/assets/avatar.png";
+	import LanguageSection from "#lib/components/sections/LanguageSection.svelte";
 	const DESCRIPTION = `i'm jack, a fullstack developer from the åland islands.
 i specialize in rust and typescript, i work on projects of any scale.
 i'm also interested in game development, modding, hardware and reverse engineering!`;
@@ -45,6 +46,7 @@ i'm also interested in game development, modding, hardware and reverse engineeri
 	</Card>
 	<ProjectsSection class="border-l-emerald-500" />
 	<CertsSection />
+	<LanguageSection />
 	<div class="grid grid-cols-1 gap-1 sm:grid-cols-3">
 		{@render link("pgp key", "/jack.asc")}
 		{@render link("email", "mailto:jack@jackssrt.com")}

@@ -9,7 +9,7 @@
 		class: klass = "",
 		children
 	}: {
-		header: Snippet;
+		header: Snippet | string;
 		href?: string;
 		class?: string;
 		children?: Snippet;
@@ -20,7 +20,9 @@
 	{href}
 	class={cn("border-l-white hover:font-normal", klass, { "hover:[&_>_h3]:font-semibold": href })}
 >
-	<h3>{@render header()}</h3>
+	<h3>
+		{#if typeof header !== "string"}{@render header()}{:else}{header}{/if}
+	</h3>
 	<p class="text-sm">
 		{@render children?.()}
 	</p>
