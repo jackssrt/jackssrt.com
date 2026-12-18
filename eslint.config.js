@@ -50,7 +50,8 @@ export default defineConfig(
 			"svelte/html-self-closing": [
 				"error",
 				"default" // or "all" or "html" or "none"
-			]
+			],
+			"@typescript-eslint/no-confusing-void-expression": "off"
 		}
 	}
 );

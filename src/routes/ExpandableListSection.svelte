@@ -12,7 +12,7 @@
 		children
 	}: {
 		class: string;
-		legendClass: Record<string, string>;
+		legendClass?: Record<string, string>;
 		name: string;
 		children?: Snippet;
 	} = $props();
@@ -20,7 +20,9 @@
 
 <Card class={twMerge("has-[summary:hover]:border-l-4", klass)}>
 	<Details {name} class="flex flex-col items-center gap-2">
-		<Legend class={legendClass} />
+		{#if legendClass}
+			<Legend class={legendClass} />
+		{/if}
 		<div class="grid w-full grid-cols-1 gap-1 sm:grid-cols-2">
 			{@render children?.()}
 		</div>
